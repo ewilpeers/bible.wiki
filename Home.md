@@ -21,5 +21,5 @@ powershell -Command "Expand-Archive bibele.zip -DestinationPath ."
 ```
 - then launch any index file
 ```bat
-start g\1_corinthians\10.html
+start g\1_Thessalonians\5.html#16
 ```
