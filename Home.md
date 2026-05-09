@@ -4,4 +4,4 @@ To set-up website locally/cloud/android:
 
 To set-up contrib env:
 1. clone this repo and new-testament repo
-2. get datasets via collab (xCollab) jupyter notebook
+2. get datasets via collab (xG_Collab) jupyter notebook
