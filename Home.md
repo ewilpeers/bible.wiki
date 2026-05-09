@@ -6,7 +6,24 @@ To set-up contrib env:
 1. clone this repo and new-testament repo
 2. get datasets via collab (xG_Collab) jupyter notebook
 
-
+# windows uzstādīšana:
+1. lejupielādē "release" uz c:\ d:\ vai kāds nu ir dziņa saknes direktoriju. Piemēram, ja c:
+   - start -> raksti `cmd` -> peles labā auss uz tā cmd -> palaist kā administratoram (run as administrator) -> jā (yes)
+   - tajā melnajā logā kas atveras: `cd \` -> spied `enter` (jeb citās tastatūrās tas ir ↵)
+       - (vai vairāki `cd ..` un ↵ (enter) ja \ zīme nav viegli atrodama uz tastatūras
+   - tad palaid lejupielādi: (kopē šo ar to kopēšanas ikonu un ielīmē klikšķinot ar labo peles ausi tajā melnajā ekrānā, tad atkal ↵ (enter) lai apstiprinātu un palaistu)
+```sh
+curl -LO https://github.com/ewilpeers/bible/releases/download/v1.0/bibele.zip
+```
+- kad atnācis, atarhivē to .zip failu ar šo komandu:
+```bat
+powershell -Command "Expand-Archive bibele.zip -DestinationPath ."
+```
+- kad atarhivēts, atver jebkuru nodaļu savā pārlūkprogrammā, piemēram:
+```bat
+start g\1_Thessalonians\5.html#16
+```
+(to pašu var sasniegt, ieejot e vai g mapju apakšmapēs (bībeles grāmatās) un atverot (nodaļas numurs).html, piem `1.html`, `2.html` utt
 # windows setup:
 1. download release to c:\ d:\ or w/e drive root. For example for c:
    - start -> write cmd -> right click -> run as administrator -> yes
