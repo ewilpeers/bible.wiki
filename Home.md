@@ -21,9 +21,12 @@ powershell -Command "Expand-Archive bibele.zip -DestinationPath ."
 ```
 - kad atarhivēts, atver jebkuru nodaļu savā pārlūkprogrammā, piemēram:
 ```bat
-start "" g\1_Thessalonians\5.html#16
+start "" g\1_Thessalonians\5.html
 ```
 (to pašu var sasniegt, ieejot e vai g mapju apakšmapēs (bībeles grāmatās) un atverot (nodaļas numurs).html, piem `1.html`, `2.html` utt
+
+---
+
 # windows setup:
 1. download release to c:\ d:\ or w/e drive root. For example for c:
    - start -> write cmd -> right click -> run as administrator -> yes
@@ -38,5 +41,5 @@ powershell -Command "Expand-Archive bibele.zip -DestinationPath ."
 ```
 - then launch any index file
 ```bat
-start "" g\1_Thessalonians\5.html#16
+start "" g\1_Thessalonians\5.html
 ```
