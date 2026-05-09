@@ -5,7 +5,8 @@ To set-up website locally/cloud/android:
 To set-up contrib env:
 1. clone this repo and new-testament repo
 2. set up miniforge for your OS if not already have
-3. launch `jupyter lab`
+3. launch `jupyter lab` from folder above the bible and new-testament folders so that you see both at jupyter
+   3.1. for windows first the jupyter lab is launchable only from (start) -> miniforge prompt
 4. get datasets via collab (xG_Collab) jupyter notebook
 
 # windows uzstādīšana:
