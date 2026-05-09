@@ -38,6 +38,18 @@ start "" g\1_Thessalonians\5.html
 
 ---
 
+# Android uzstādīšana.
+1. dabū adb tools
+2. kļūsti par developer (7x uz sērijas numura par telefonu... izvēlnē iestatījumos)
+3. ```cmd
+adb devices
+```
+skaties lai ir device nevis offline.
+4. izveido mapi piemēram /sdcard/Bibele
+
+
+---
+
 # windows setup:
 1. download release to c:\ d:\ or w/e drive root. For example for c:
    - start -> write cmd -> right click -> run as administrator -> yes
