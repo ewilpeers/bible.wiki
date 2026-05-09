@@ -11,7 +11,7 @@ To set-up contrib env:
 1. download release to c:\ d:\ or w/e drive root. For example for c:
    - start -> write cmd -> right click -> run as administrator -> yes
    - there `cd \` (or multiple `cd ..` if \ is not on keyboard ez to find
-   - then start download:
+   - then start download: (copy here and paste in that black window by pressing right mouse button there)
 ```sh
 curl -LO https://github.com/ewilpeers/bible/releases/download/v1.0/bibele.zip
 ```
