@@ -1,4 +1,4 @@
-Welcome to the bible wiki!
+# dev / excel edit setup
 To set-up website locally/cloud/android:
 1. follow video instructions in aREADME folder
 
