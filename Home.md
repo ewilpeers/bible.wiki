@@ -50,7 +50,22 @@ adb devices
 skaties lai ir device nevis offline.
 
 4. izveido mapi piemēram /sdcard/Bibele
-5. android studio uzbūvē webview wrapper, un ja nepieciešams pielabo to stringu (/sdcard/ utt tiks pielikts pats zemāk, bet tieši to Bibele/utt stringu, ja Tev atzipots citādi nekā man bij)
+
+```cmd
+adb shell mkdir /sdcard/Bibele
+```
+5. ja kļūda ka vairākas ierīces, tad
+```cmd
+adb devices
+```
+un turpmāk ik komandā aiz adb uzreiz ierīces nosaukumu / numuru ko devices parādīja
+adb `-s numurs` komanda
+
+6. iekopē arhīvu ar .html un .mp3 failiem
+```cmd
+adb push .\bibele_andr.zip /sdcard/Bibele/
+```
+7. android studio uzbūvē webview wrapper, un ja nepieciešams pielabo to stringu (/sdcard/ utt tiks pielikts pats zemāk, bet tieši to Bibele/utt stringu, ja Tev atzipots citādi nekā man bij)
 
 ---
 
