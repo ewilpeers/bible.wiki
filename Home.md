@@ -36,6 +36,8 @@ start "" g\1_Thessalonians\5.html
 ```
 (to pašu var sasniegt, ieejot e vai g mapju apakšmapēs (bībeles grāmatās) un atverot (nodaļas numurs).html, piem `1.html`, `2.html` utt
 
+https://github.com/user-attachments/assets/6d9783e2-7f3b-4fdf-92dc-e096fcaabf17
+
 ---
 
 # Android uzstādīšana.
@@ -74,8 +76,6 @@ adb push .\bibele_andr.zip /sdcard/Bibele/
 ```sh
 adb -s G0W0T8058452F5KQ shell settings put system screen_off_timeout 1800000
 ```
-
-![uzKindle android](https://github.com/user-attachments/assets/1d21c05b-9ff5-4e65-811d-f389f8314212)
 
 https://github.com/user-attachments/assets/1d21c05b-9ff5-4e65-811d-f389f8314212
 
