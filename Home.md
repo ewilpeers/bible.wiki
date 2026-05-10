@@ -69,6 +69,12 @@ adb push .\bibele_andr.zip /sdcard/Bibele/
 7. uzstādi ja jau nav (parasti nāk komplektā failu pārvaldniekiem, iebūvēts pārvaldniekā) - jebkuru aplikāciju, kas atarhivē (unzip) un atarhivē to .zip failu
 8. android studio uzbūvē webview wrapper, un ja nepieciešams pielabo to stringu (/sdcard/ utt tiks pielikts pats zemāk, bet tieši to Bibele/utt stringu, ja Tev atzipots citādi nekā man bij)
 
+9. vecajam Kindle kad ekrāns atslēdzas (aizmieg), mežonīgi samazinās atarhivēšanas ātrums! Tāpēc jāiestata bija aizmigšanas laiks uz kaut ko lielu, piemēram:
+
+```sh
+adb -s G0W0T8058452F5KQ shell settings put system screen_off_timeout 1800000
+```
+
 ---
 
 # windows setup:
