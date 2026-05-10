@@ -43,5 +43,9 @@ find . -name '*.html' -exec sed -i "s|'/g'|'../../g'|g" {} +
 ```
 now we're golden :)
 ```sh
+zip bibele_andr.zip . -r
+```
+
+```sh
 gh release create v1.0-android bibele_andr.zip   --repo ewilpeers/bible   --title "v1.0-android"   --notes "Bible data release for Android (relative loc)"
 ```
