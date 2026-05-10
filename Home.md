@@ -75,6 +75,8 @@ adb push .\bibele_andr.zip /sdcard/Bibele/
 adb -s G0W0T8058452F5KQ shell settings put system screen_off_timeout 1800000
 ```
 
+![uzKindle](https://github.com/ewilpeers/bible/raw/refs/heads/master/aREADME/uzKindle.mp4)
+
 ---
 
 # windows setup:
