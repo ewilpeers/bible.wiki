@@ -27,10 +27,6 @@ find . -name '*.html' -exec sed -i 's|/strongs_p|../../strongs_p|g' {} +
 ```
 
 ```sh
-find . -name '*.html' -exec sed -i 's|/strongs_p_g|../../strongs_p_g|g' {} +
-```
-
-```sh
 find . -name '*.html' -exec sed -i 's|https://t.noit.pro||g' {} +
 ```
 cat e/ruth/1.html | grep siteRoot -A 7 # finding out that javascript still has / links not relative links
