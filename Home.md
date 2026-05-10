@@ -66,7 +66,7 @@ adb `-s numurs` komanda
 adb push .\bibele_andr.zip /sdcard/Bibele/
 ```
 
-7. uzstādi ja jau nav (parasti nāk komplektā failu pārvaldniekiem) jebkuru aplikāciju, kas atarhivē (unzip) un atarhivē to .zip failu
+7. uzstādi ja jau nav (parasti nāk komplektā failu pārvaldniekiem, iebūvēts pārvaldniekā) - jebkuru aplikāciju, kas atarhivē (unzip) un atarhivē to .zip failu
 8. android studio uzbūvē webview wrapper, un ja nepieciešams pielabo to stringu (/sdcard/ utt tiks pielikts pats zemāk, bet tieši to Bibele/utt stringu, ja Tev atzipots citādi nekā man bij)
 
 ---
