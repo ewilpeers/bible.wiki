@@ -39,14 +39,17 @@ start "" g\1_Thessalonians\5.html
 ---
 
 # Android uzstādīšana.
+
 1. dabū adb tools
 2. kļūsti par developer (7x uz sērijas numura par telefonu... izvēlnē iestatījumos)
-3. ```cmd
+3. paskaties vai esi savienojies (pēc vada iespraušanas telefonā un kompī)
+
+```cmd
 adb devices
 ```
 skaties lai ir device nevis offline.
 4. izveido mapi piemēram /sdcard/Bibele
-
+5. android studio uzbūvē webview wrapper, un ja nepieciešams pielabo to stringu (/sdcard/ utt tiks pielikts pats zemāk, bet tieši to Bibele/utt stringu, ja Tev atzipots citādi nekā man bij)
 
 ---
 
