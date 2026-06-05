@@ -45,3 +45,7 @@ zip bibele_andr.zip . -r
 ```sh
 gh release create v1.0-android bibele_andr.zip   --repo ewilpeers/bible   --title "v1.0-android"   --notes "Bible data release for Android (relative loc)"
 ```
+# for local independent (refsources too):
+```sh
+https://www.digitale-sammlungen.de/en/view/bsb10914821?page=38 -> ../../gluck1/00038.png
+```
