@@ -40,6 +40,14 @@ find . -name "*.html" -exec perl -pi -e '
   #ge
 ' {} +
 ```
+### and the lnb broken rev pages too (redir to jd):
+```sh
+find . -name "*.html" -exec perl -pi -e '
+  s#https://gramatas\.lndb\.lv/periodika2-viewer/\?lang=fr#panel:pp\|issue:\d+\|page:(\d+)#
+    "../../jd_1698/" . sprintf("%05d", $1) . ".jpeg"
+  #ge
+' {} +
+```
 # pack - now we're golden :)
 ```sh
 tar zcf 1.1.2--l3.tar e g
