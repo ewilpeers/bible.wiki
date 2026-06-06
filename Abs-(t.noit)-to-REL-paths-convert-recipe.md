@@ -1,7 +1,4 @@
-```sh
-mkdir andro
-```
-cd /path/to/sites
+
 ```sh
 cp strongs_p ../andro/ -r
 ```
@@ -10,6 +7,11 @@ cp strongs_p ../andro/ -r
 cp strongs_p_g ../andro/ -r
 ```
 
+# here
+```sh
+mkdir andro
+```
+cd /path/to/sites
 ```sh
 cp e ../andro/ -r
 ```
@@ -21,7 +23,7 @@ cp g ../andro/ -r
 ```sh
 cd ../andro
 ```
-
+# --l3 un --local
 ```sh
 find . -name '*.html' -exec sed -i 's|/strongs_p|../../strongs_p|g' {} +
 ```
@@ -29,6 +31,17 @@ find . -name '*.html' -exec sed -i 's|/strongs_p|../../strongs_p|g' {} +
 ```sh
 find . -name '*.html' -exec sed -i 's|https://t.noit.pro||g' {} +
 ```
+# pack - now we're golden :)
+```sh
+tar zcf 1.1.2--l3.tar e g
+```
+
+```sh
+gh release create 1.1.2--l3.tar   --repo ewilpeers/bible   --title "1.1.2--l3"   --notes "Bible data release for Android (relative loc)"
+```
+
+# old notes (now shipped in std as relative, besides this was hurting /g switch for regexes too
+
 cat e/ruth/1.html | grep siteRoot -A 7 # finding out that javascript still has / links not relative links
 ```sh
 find . -name '*.html' -exec sed -i "s|'/e'|'../../e'|g" {} +
@@ -37,15 +50,9 @@ find . -name '*.html' -exec sed -i "s|'/e'|'../../e'|g" {} +
 ```sh
 find . -name '*.html' -exec sed -i "s|'/g'|'../../g'|g" {} +
 ```
-now we're golden :)
-```sh
-zip bibele_andr.zip . -r
-```
 
-```sh
-gh release create v1.0-android bibele_andr.zip   --repo ewilpeers/bible   --title "v1.0-android"   --notes "Bible data release for Android (relative loc)"
-```
-# for local independent (refsources too):
+
+# for --local independent (refsources too):
 ```sh
 https://www.digitale-sammlungen.de/en/view/bsb10914821?page=38 -> ../../gluck1/00038.png
 ```
