@@ -31,6 +31,15 @@ find . -name '*.html' -exec sed -i 's|/strongs_p|../../strongs_p|g' {} +
 ```sh
 find . -name '*.html' -exec sed -i 's|https://t.noit.pro||g' {} +
 ```
+
+# now for --local remove href to samlungen images:
+```sh
+find . -name "*.html" -exec perl -pi -e '
+  s#https://www\.digitale-sammlungen\.de/en/view/([^?]+)\?page=(\d+)#
+    "../../gluck1/" . $1 . "_" . sprintf("%05d", $2) . ".jpg"
+  #ge
+' {} +
+```
 # pack - now we're golden :)
 ```sh
 tar zcf 1.1.2--l3.tar e g
