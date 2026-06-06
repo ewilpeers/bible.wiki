@@ -43,9 +43,9 @@ find . -name "*.html" -exec perl -pi -e '
 ### and the lnb broken rev pages too (redir to jd):
 ```sh
 find . -name "*.html" -exec perl -pi -e '
-  s#https://gramatas\.lndb\.lv/periodika2-viewer/\?lang=fr#panel:pp\|issue:\d+\|page:(\d+)#
+  s~https://gramatas\.lndb\.lv/periodika2-viewer/\?lang=fr#panel:pp\|issue:\d+\|page:(\d+)~
     "../../jd_1698/" . sprintf("%05d", $1) . ".jpeg"
-  #ge
+  ~ge
 ' {} +
 ```
 # pack - now we're golden :)
